@@ -2,6 +2,7 @@
 *__pycache__/
 venv/
 node_modules/
+redis-*/
 *-main*
 *.swp
 package-lock.json
